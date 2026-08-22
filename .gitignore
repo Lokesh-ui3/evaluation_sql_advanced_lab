@@ -1,0 +1,4 @@
+*.db
+*.sqlite3
+lab.db
+.DS_Store
