@@ -1,5 +1,6 @@
 -- Seed data for PostgreSQL & MySQL Analytics Lab
 
+DROP TABLE IF EXISTS subscriptions;
 CREATE TABLE subscriptions (
     id INTEGER PRIMARY KEY,
     user_id INTEGER,
@@ -18,6 +19,7 @@ INSERT INTO subscriptions VALUES (6, 106, 'Pro', 100.0, 'CANCELLED', '2023-01-05
 INSERT INTO subscriptions VALUES (7, 107, 'Enterprise', 1000.0, 'CANCELLED', '2023-01-20');
 INSERT INTO subscriptions VALUES (8, 108, 'Pro', 100.0, 'ACTIVE', '2023-03-15');
 
+DROP TABLE IF EXISTS payments;
 CREATE TABLE payments (
     id INTEGER PRIMARY KEY,
     subscription_id INTEGER,
@@ -35,6 +37,7 @@ INSERT INTO payments VALUES (6, 3, 100.0, 'SUCCESS', '2023-02-01');
 INSERT INTO payments VALUES (7, 3, 100.0, 'SUCCESS', '2023-03-01');
 INSERT INTO payments VALUES (8, 8, 100.0, 'FAILED', '2023-03-15');
 
+DROP TABLE IF EXISTS accounts;
 CREATE TABLE accounts (
     id INTEGER PRIMARY KEY,
     account_number TEXT,
@@ -48,6 +51,7 @@ INSERT INTO accounts VALUES (2, 'ACC-1002', 12000.0, 'GOLD', '2023-01-05');
 INSERT INTO accounts VALUES (3, 'ACC-1003', 3500.0, 'SILVER', '2023-01-10');
 INSERT INTO accounts VALUES (4, 'ACC-1004', 85000.0, 'PLATINUM', '2023-01-12');
 
+DROP TABLE IF EXISTS audit_logs;
 CREATE TABLE audit_logs (
     id INTEGER PRIMARY KEY,
     account_id INTEGER,
